@@ -1,0 +1,118 @@
+.widgets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.widget-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.primary-gradient {
+  background: linear-gradient(135deg, var(--primary) 0%, #FFA86B 100%);
+  border: none;
+}
+
+.widget-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.primary-bg { background-color: var(--primary-light); }
+.success-bg { background-color: var(--status-success-bg); }
+.warning-bg { background-color: var(--status-pending-bg); }
+
+.text-success { color: var(--status-success); }
+.text-warning { color: var(--status-pending); }
+
+.widget-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.widget-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.widget-label {
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.text-white { color: white; }
+.opacity-80 { opacity: 0.8; }
+.text-sm { font-size: 0.875rem; }
+
+.dashboard-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--border-color);
+  z-index: 0;
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+  z-index: 1;
+}
+
+.timeline-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  margin-top: 4px;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 4px white;
+}
+
+.bg-success { background-color: var(--status-success); }
+.bg-warning { background-color: var(--status-pending); }
+
+.timeline-content {
+  flex: 1;
+  background-color: var(--bg-main);
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
